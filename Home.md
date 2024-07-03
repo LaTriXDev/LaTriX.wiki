@@ -4,7 +4,7 @@ Im Zuge dieses Softwareprojekts soll eine C#-Klassenbibliothek erstellt werden, 
 
 Roadmap (_muss_ bearbeitet werden):
 
-- Roadmap schreiben
+- ~Roadmap schreiben~
 - .gitignore einrichten
 - Issues erstellen und zuweisen
 - Klassendesign in UML festhalten
