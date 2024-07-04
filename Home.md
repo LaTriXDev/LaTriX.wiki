@@ -17,6 +17,7 @@ Roadmap (_muss_ bearbeitet werden):
 - GUI (zunächst ohne Funktionalität) erstellen
 - GUI-Funktionalität implementieren
 - Dokumentation mit Tutorial, Beispielcode und API-Erläuterungen abschließen
+- Release des fertigen Produktes inkl. ausführbarer Datei erstellen
 
 QoL-Features (_können_ bearbeitet werden, sind aber für die Fertigstellung des Projektes nicht notwendig):
 
