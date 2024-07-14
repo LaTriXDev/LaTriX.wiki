@@ -1,6 +1,6 @@
 Aktueller Stand des UML-Klassendesigns:
 
-![include](https://www.plantuml.com/plantuml/png/dL51QiCm4Bph5JecbFp0c9GSIY61GDsIwzPPN55PCYlP54h_tjKcKjCab19yyCxCpcYGbY42nR6tQe3s7JhKQsZ8xDRcLNsgra88YS7Tohi9AI8nVQUhYdtHj7MjGoJZEdtKDy3me_7YcHrGrTIwbsd-b_K5s-WfMmyeMIUPvkgBlykM3OOOIjM4hjITlDcBzk-MnN5xkOVdnzBhVXYa2FzdQRcmJszehKWPdEWRC6xBWQ9dy4iVpPPyHz2VlOf8dAXNX13nYCIg4hrOr3-dvq7OSkP9U5vNMHJYx9uv-VBshoqkqUt7tdu3)
+![include](https://www.plantuml.com/plantuml/png/ZL3HQW8n47o_hyYZKkqNs4FnGGeAGg_5r_JSdg59JZPxKX3_lTbSBurSACK7TsVcPZQpT2IHEgEBiwm_PGDYAojKXwrwBwv5hQLpZC1XtTeB805w-460xOnOQTLO0vR4LSC7pKJjPy2PGDMSwEPbYuMt9rMNfN24oZRYnsOd_VfLjS5wKPMJ7l2JC66Q9Uvoc9uYzjX7JV_AU8EQMamoUe0pBc7wRyOypQXF4iK6AChM7fXaZAR5pV_6jLRWoCLkUSlqUsdLCN2vlaPbJTClSgyVFJrxtERrETwrEf_v4FwVi3YYBoVGcgcu9FnEAhltXip7vOxlr1xR1gLXITehKzvHh14a0Mz3TC7mV5x-fWz3G6DcOZx8Yu4Cm7tFx3nkFoTSWZrsHdy3)
 
 Die Klasse `LaTeXConverter` übernimmt dabei die eigentliche Matrix/Vektor-zu-String-Konversion und wird als eigene Klassenbibliothek zur Verfügung gestellt. Insbesondere ist diese von den für die GUI-Darstellung im MAUI-Framework benötigten Klassen separiert (d.h. die Businesslogik der GUI greift nur auf die `LaTeXConverter`-Methoden zu, aber nicht umgekehrt), sodass sie auch einfach für Projekte genutzt werden kann, in denen die spezifische LaTriX-GUI-Implementierung keine Rolle spielt.
 
