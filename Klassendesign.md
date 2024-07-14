@@ -1,0 +1,7 @@
+Aktueller Stand des UML-Klassendesigns:
+
+![include](https://www.plantuml.com/plantuml/png/dL51QiCm4Bph5JecbFp0c9GSIY61GDsIwzPPN55PCYlP54h_tjKcKjCab19yyCxCpcYGbY42nR6tQe3s7JhKQsZ8xDRcLNsgra88YS7Tohi9AI8nVQUhYdtHj7MjGoJZEdtKDy3me_7YcHrGrTIwbsd-b_K5s-WfMmyeMIUPvkgBlykM3OOOIjM4hjITlDcBzk-MnN5xkOVdnzBhVXYa2FzdQRcmJszehKWPdEWRC6xBWQ9dy4iVpPPyHz2VlOf8dAXNX13nYCIg4hrOr3-dvq7OSkP9U5vNMHJYx9uv-VBshoqkqUt7tdu3)
+
+Die Klasse `LaTeXConverter` übernimmt dabei die eigentliche Matrix/Vektor-zu-String-Konversion und wird als eigene Klassenbibliothek zur Verfügung gestellt. Insbesondere ist diese von den für die GUI-Darstellung im MAUI-Framework benötigten Klassen separiert (d.h. die Businesslogik der GUI greift nur auf die `LaTeXConverter`-Methoden zu, aber nicht umgekehrt), sodass sie auch einfach für Projekte genutzt werden kann, in denen die spezifische LaTriX-GUI-Implementierung keine Rolle spielt.
+
+Die Test-Klasse für `LaTeXConverter`, `TestLaTeXConverter`, wird zwar in eigenen Dateien verwaltet und ist für die Einbindung von `LaTeXConverterLib` nicht unbedingt nötig, ist aber für Entwicklungszwecke der Bibliothek trotzdem mit dieser verbunden (wer an `LaTeXConverter` entwickelt, muss dabei auch die Tests der Testklasse erfüllen).
