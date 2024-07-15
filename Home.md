@@ -22,3 +22,4 @@ Roadmap (_muss_ bearbeitet werden):
 QoL-Features (_können_ bearbeitet werden, sind aber für die Fertigstellung des Projektes nicht notwendig):
 
 - LaTeX-Converter-Klasse mit Rückkonversionsmethode ausstatten (LaTeX-Code wird zurück in Math.NET Matrix oder Vektor konvertiert)
+- regionales Dezimaltrennzeichen zulassen (statt standardmäßigem Dezimalpunkt)
