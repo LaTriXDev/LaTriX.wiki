@@ -1,5 +1,5 @@
 # Repository-Workflows: Build and Test
-
+[![Build and Test](https://github.com/Supergecki/LaTriX/actions/workflows/dotnet-CI.yml/badge.svg)](https://github.com/Supergecki/LaTriX/actions/workflows/dotnet-CI.yml)
 ### Was es tut:
 Dieser Workflow ist so eingerichtet, dass er das **Build- und Testen unseres Codes automatisch durchführt**. Der Workflow wird sowohl bei jedem Push als auch bei jeder Pull-Request auf den `main`-Branch ausgelöst. Er aktualisiert, baut und testet den Code, um sicherzustellen, dass keine neuen Änderungen das aktuelle Code-Verzeichnis negativ beeinflussen.
 
