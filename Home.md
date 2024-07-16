@@ -8,11 +8,11 @@ Roadmap (_muss_ bearbeitet werden):
 - ~.gitignore einrichten~
 - ~Issues erstellen und zuweisen~
 - Klassendesign in UML festhalten
-- Automatische Build-Prozesse für Continuous Integration erstellen
+- ~Automatische Build-Prozesse für Continuous Integration erstellen~
 - Automatische Dokumentationserstellung mit Doxygen einrichten
-- LaTeXConverter-Klasse mit Matrix-Konversionsmethode ausstatten
-- LaTeXConverter-Klasse mit Vektor-Konversionsmethode ausstatten (diese nutzt im Idealfall die Matrix-Konversionsimplementierung)
-- Klassenbibliothek mit integrierten Tests ausstatten (Vorschlag: xUnit-Framework)
+- ~LaTeXConverter-Klasse mit Matrix-Konversionsmethode ausstatten~
+- ~LaTeXConverter-Klasse mit Vektor-Konversionsmethode ausstatten (diese nutzt im Idealfall die Matrix-Konversionsimplementierung)~
+- ~Klassenbibliothek mit integrierten Tests ausstatten (Vorschlag: xUnit-Framework)~
 - GUI-Mockup designen
 - GUI (zunächst ohne Funktionalität) erstellen
 - GUI-Funktionalität implementieren
