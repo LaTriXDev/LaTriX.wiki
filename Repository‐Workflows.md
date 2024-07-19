@@ -49,3 +49,50 @@ jobs:
     # Testen
     - name: Run tests
       run: dotnet test src --no-restore --verbosity normal
+```
+# Generate Doxygen Documentation
+[![Generate Doxygen Documentation](https://github.com/Supergecki/LaTriX/actions/workflows/Doxygen.yml/badge.svg)](https://github.com/Supergecki/LaTriX/actions/workflows/Doxygen.yml)
+
+### Was es tut:
+Dieser Workflow ist so eingerichtet, dass er automatisch die Dokumentation des Codes generiert und auf GitHub Pages bereitstellt. Der Workflow wird sowohl bei jedem Push als auch bei jeder Pull-Request auf den `main`-Branch ausgelöst.
+
+### Warum es das tut:
+Dieser Workflow zielt darauf ab, die Dokumentation stets aktuell und zugänglich zu halten, ohne dass manuelle Eingriffe erforderlich sind. Dies spart Zeit und reduziert Fehler, die durch veraltete Dokumentation entstehen können.
+
+### Wie es getestet wurde:
+Dieser Workflow wurde durch das Erstellen von Test-Pushes oder Pull-Requests im `main`-Branch validiert. Dabei wurden die Schritte zur Dokumentationserstellung und -bereitstellung überprüft, um sicherzustellen, dass die Dokumentation erfolgreich auf GitHub Pages veröffentlicht wird.
+
+### Workflow Konfiguration:
+
+```yaml
+name: Generate Doxygen Documentation
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  generate-docs:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Doxygen
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y doxygen graphviz
+
+    - name: Generate Documentation
+      run: doxygen Doxyfile
+
+    - name: Deploy
+      uses: peaceiris/actions-gh-pages@v4
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./docs/html
