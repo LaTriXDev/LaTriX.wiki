@@ -148,3 +148,29 @@ Mit einem LaTeXToPdf-Compiler erhalten wir das gewünschte Ergebnis. Wichtig ist
 ## Quelldateien
 
 Die für dieses Beispielprojekt verwendeten Quelldateien finden Sie im `examples`-Ordner des Repositories.
+
+# LaTriXGUI Tutorial
+
+In diesem Tutorial wird dasselbe LaTeX-Dokument wie oben erstellt. Der LaTeX-Anteil ist derselbe und kann analog übernommen werden.
+
+Wir starten die ausführbare Datei der LaTriXGUI (so etwas wie `LaTriXGUI.exe` o.ä.). Es öffnet sich folgendes Fenster: 
+![gui1](https://github.com/user-attachments/assets/7738eb2c-e44a-464c-8864-ba8afd8d9fce)
+
+Die Nutzeroberfläche ist grundsätzlich in zwei Teile geteilt. Im linken Teil befinden sich oben, überschrieben mit "Zeilen" bzw. "Spalten", je zwei "Stepper"-Steuerelemente, mit denen die Größe der zu erstellenden Matrix eingegeben bzw. eingestellt werden kann. Darunter befindet sich eine tabellarische Eingabemaske, wobei in jedes Feld eine Zahl eingetragen werden kann.
+
+Im rechten Teil befindet sich eine Vorschaubox, welche den Code, der generiert werden wird, bereits vorher anzeigt. Darüber befinden sich ein Dropdown-Menü "Ausrichtung", in dem der Ausrichtungs- ("Alignment") Parameter eingestellt werden kann und daneben ein Knopf, der ein Kopieren des Codes in die Zwischenablage ermöglicht.
+
+Für unsere erste Beispielmatrix stellen wir 5 Zeilen und 5 Spalten ein. Danach reicht es aus, in die Hauptdiagonalfelder der tabellarischen Eingabemaske Einsen einzutragen - leere Felder werden automatisch als Nullen interpretiert:
+![gui2](https://github.com/user-attachments/assets/d50c55f8-7f26-4b24-a592-814d50e685cc)
+
+Ein Knopfdruck in "Kopieren in Zwischenablage" gibt uns den Code in die Zwischenablage und wir können ihn direkt in unser LaTeX-Dokument einfügen:
+![gui3](https://github.com/user-attachments/assets/cdf4ef28-1dca-4f65-9a2a-fc050518cd34)
+
+Für die beiden anderen Beispielmatrizen stellen wir wieder die Matrix-Größe ein (3 Zeilen und 4 Spalten) und tragen nacheinander die Zahlen ein. Dabei erkennt die GUI sowohl '.' als auch ',' als Dezimaltrennzeichen. Jetzt können wir oben rechts im "Ausrichtung"-Dropdown-Menü die gewünschte Ausrichtung auswählen, zunächst probieren wir "rechtsbündig":
+![gui4](https://github.com/user-attachments/assets/45ed2d26-2cce-40d4-85eb-e1902a102917)
+
+Dann können wir den Code wieder kopieren, der Code wurde dann bereits angepasst. ("Linksbündig" funktioniert genauso, dann im Dropdown-Menü einfach "linksbündig" statt "rechtsbündig" auswählen.)
+
+Um die Vektoren darzustellen, nutzen wir einfach 1-reihige oder 1-spaltige Matrizen.
+
+Das war es schon, vielen Dank, dass Sie LaTriX nutzen!
