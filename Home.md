@@ -13,10 +13,10 @@ Roadmap (_muss_ bearbeitet werden):
 - ~LaTeXConverter-Klasse mit Matrix-Konversionsmethode ausstatten~
 - ~LaTeXConverter-Klasse mit Vektor-Konversionsmethode ausstatten (diese nutzt im Idealfall die Matrix-Konversionsimplementierung)~
 - ~Klassenbibliothek mit integrierten Tests ausstatten (Vorschlag: xUnit-Framework)~
-- GUI-Mockup designen
-- GUI (zunächst ohne Funktionalität) erstellen
-- GUI-Funktionalität implementieren
-- Dokumentation mit Tutorial, Beispielcode und API-Erläuterungen abschließen
+- ~GUI-Mockup designen~
+- ~GUI (zunächst ohne Funktionalität) erstellen~
+- ~GUI-Funktionalität implementieren~
+- ~Dokumentation mit Tutorial, Beispielcode und API-Erläuterungen abschließen~
 - Release des fertigen Produktes inkl. ausführbarer Datei erstellen
 
 QoL-Features (_können_ bearbeitet werden, sind aber für die Fertigstellung des Projektes nicht notwendig):
