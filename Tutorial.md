@@ -155,7 +155,7 @@ In diesem Tutorial wird dasselbe LaTeX-Dokument wie oben erstellt. Der LaTeX-Ant
 
 **ACHTUNG:** LaTriXGUI läuft momentan nur unter Windows-Systemen, andere Betriebssysteme werden (noch) nicht unterstützt.
 
-Wir starten die ausführbare Datei der LaTriXGUI (so etwas wie `LaTriXGUI.exe` o.ä.). Es öffnet sich folgendes Fenster: 
+Wir starten die ausführbare Datei der LaTriXGUI (so etwas wie `LaTriXGUI.exe` o.ä.). Diese erhalten Sie aus dem neuesten [Release](https://github.com/Supergecki/LaTriX/releases/). Es öffnet sich folgendes Fenster: 
 ![gui1](https://github.com/user-attachments/assets/7738eb2c-e44a-464c-8864-ba8afd8d9fce)
 
 Die Nutzeroberfläche ist grundsätzlich in zwei Teile geteilt. Im linken Teil befinden sich oben, überschrieben mit "Zeilen" bzw. "Spalten", je zwei "Stepper"-Steuerelemente, mit denen die Größe der zu erstellenden Matrix eingegeben bzw. eingestellt werden kann. Darunter befindet sich eine tabellarische Eingabemaske, wobei in jedes Feld eine Zahl eingetragen werden kann.
