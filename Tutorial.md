@@ -153,6 +153,8 @@ Die für dieses Beispielprojekt verwendeten Quelldateien finden Sie im `examples
 
 In diesem Tutorial wird dasselbe LaTeX-Dokument wie oben erstellt. Der LaTeX-Anteil ist derselbe und kann analog übernommen werden.
 
+**ACHTUNG:** LaTriXGUI läuft momentan nur unter Windows-Systemen, andere Betriebssysteme werden (noch) nicht unterstützt.
+
 Wir starten die ausführbare Datei der LaTriXGUI (so etwas wie `LaTriXGUI.exe` o.ä.). Es öffnet sich folgendes Fenster: 
 ![gui1](https://github.com/user-attachments/assets/7738eb2c-e44a-464c-8864-ba8afd8d9fce)
 
