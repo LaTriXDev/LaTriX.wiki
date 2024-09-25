@@ -1,4 +1,4 @@
-Die Klassenreferenz des LaTriX-Projekts ist auf die GitHubPages-Seite ausgelagert: https://supergecki.github.io/LaTriX/
+Die Klassenreferenz des LaTriX-Projekts ist auf die GitHubPages-Seite ausgelagert: https://latrixdev.github.io/LaTriX/
 
 Hier befinden sich daher Antworten auf einige häufig gestellte Fragen.
 
